@@ -1,3 +1,27 @@
+#file types to ignore
+*.Rproj
+*.txt
+*.Rhistory
+*.gslides
+*.RData
+*.tif
+*.R
+*/Data
+
+#files to ignore
+penstemon-mapping.html
+penstemon-mapping.Rmd
+distribution-mapping.Rproj
+
+
+#RStudio files
+.Rproj.user/
+
+#Folders
+images/
+climate/
+
+
 # History files
 .Rhistory
 .Rapp.history
